@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Style -->
+ <link rel="stylesheet" href="api_style.css">
+<title>Galereya — Photos API</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">JSONPlaceholder / Photos</div>
+  <h1>Galereya</h1>
+  <p class="subtitle">API orqali olingan rasmlar to'plami — nazorat uchun amaliy loyiha</p>
+</header>
+
+<div class="controls">
+  <input type="text" id="searchInput" placeholder="Sarlavha bo'yicha qidirish...">
+  <select id="albumFilter">
+    <option value="all">Barcha albomlar</option>
+  </select>
+</div>
+
+<div id="status">Yuklanmoqda...</div>
+<div class="gallery" id="gallery"></div>
+
+<div class="load-more-wrap">
+  <button id="loadMore">Ko'proq ko'rsat</button>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="close-btn" id="closeBtn">&times;</button>
+  <div class="lightbox-content">
+    <img id="lightboxImg" src="" alt="">
+    <div class="caption" id="lightboxCaption"></div>
+    <div class="meta" id="lightboxMeta"></div>
+  </div>
+</div>
+
+<script src="api.js">
+
+</script>
+
+</body>
+</html>
